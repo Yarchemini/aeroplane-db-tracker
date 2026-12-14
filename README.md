@@ -1,19 +1,8 @@
-﻿# Aeroplane Tracker
+﻿# Aeroplane DB Tracker
 
-Консольное приложение на Python для отслеживания самолётов в воздушном пространстве выбранной страны.
+Проект для сбора данных о самолётах в воздушном пространстве 10 стран через OpenSky Network и Nominatim API с сохранением в PostgreSQL и аналитикой через класс DBManager.
 
-## Запуск проекта
+## Установка и запуск
 1. Установите зависимости: pip install -r requirements.txt
-2. Запустите программу: python main.py
-3. Запустите тесты: pytest --cov=src --cov-report=html
-
-## Отчёт о покрытии тестами (76%)
-Подробный HTML-отчёт находится в папке htmlcov/index.html.
-
-| Модуль | Покрытие |
-| :--- | :---: |
-| src/api.py | 76% |
-| src/models.py | 83% |
-| src/storage.py | 80% |
-| src/utils.py | 54% |
-| **TOTAL** | **76%** |
+2. Создайте в корне проекта файл database.ini с параметрами подключения к PostgreSQL (host, user, password, port).
+3. Запустите программу: python main.py
